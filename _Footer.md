@@ -1,1 +1,1 @@
-[Home](https://github.com/Ralim/IronOS/wiki)
+[Documentation](https://ralim.github.io/IronOS)
