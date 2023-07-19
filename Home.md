@@ -1,4 +1,4 @@
-# IMPORTANT NOTICE
+# IMPORTANT NOTICE!
 
 ---
 
@@ -17,7 +17,3 @@ It is highly recommended to use a PD adapter where possible as this allows the I
 
 These Irons can only turn the tip on and off in software, this means that they can't control the maximum power drawn from the supply. This is why when using PD the iron may select a lower voltage than your power supplies maximum. This is to prevent your power supply failing from over current.
 
----
-
-[TS80](TS80.md)
-[Building](Building.md)
